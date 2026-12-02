@@ -84,5 +84,5 @@
 <footer><div class="container footer-inner"><span>© <span id="year">2026</span> Md. Rashedul Islam. All rights reserved.</span><div class="social-links"><a href="https://scholar.google.com/citations?user=pAEtcOkAAAAJ&amp;hl=en" rel="noopener noreferrer" target="_blank">Google Scholar</a><a href="https://www.linkedin.com/in/raselrana182/" rel="noopener noreferrer" target="_blank">LinkedIn</a><a href="mailto:raselrana182@gmail.com">Email</a></div></div></footer>
 <script>document.getElementById('year').textContent=new Date().getFullYear();
 document.querySelectorAll('.filter').forEach(function(button){button.addEventListener('click',function(){const value=button.dataset.filter;document.querySelectorAll('.filter').forEach(function(b){b.setAttribute('aria-pressed',String(b===button));});document.querySelectorAll('#publications .publication').forEach(function(p){p.hidden=value!=='all' && p.dataset.kind!==value;});});});</script>
-<script src="./portfolio-enhancements.js" defer></script>    
+<!-- <script src="./portfolio-enhancements.js" defer></script>     -->
 </body></html>
